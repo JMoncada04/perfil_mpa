@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Portafolio</title>
+    <link rel="stylesheet" href="./src/less/style.less">
+    <script  type="module" src="./src/main.js"></script>
+
+
+</head>
+
+<body>
+
+    {{>header}}
+    <main>
+        <div class="container">
+            <div class="row" id="info-personal">
+                <div class="box">
+                    <h2>Info Personal</h2>
+                    <img src="./src/assets/images/CamisaBlanca.jpg" alt="Foto de perfil" class="profile-img">
+                    <p><strong>Jose Luis Moncada Peralta</strong></p>
+                    <p> <strong>Pregrado:</strong> Ingeniero en Ciencias de la Computación</p>
+                    <p><strong>Educación Básica:</strong> BTP en Informática</p>
+                    <p><strong>Edad:</strong> 21 años</p>
+                    <p><strong>Ubicación:</strong> La Ceiba, Honduras</p>
+                </div>
+                <div class="box">
+                    <h2>Descripción</h2>
+                    <p>
+                        <strong>Desarrollador Full-Stack</strong> entusiasta, enfocado en Laravel, Vue.js e Inertia.js.
+                        Apasionado por la administración de sistemas Linux y el desarrollo de aplicaciones móviles.
+                        <br><br>
+                        Especializado en crear soluciones escalables, transformando requerimientos técnicos en
+                        interfaces
+                        intuitivas.
+                        Defensor de las buenas prácticas de ingeniería, el código limpio y el aprendizaje constante para
+                        optimizar
+                        la experiencia de usuario y el rendimiento de los sistemas.
+                    </p>
+                </div>
+            </div>
+
+            {{>proyectos}}
+
+            <footer>
+                <h2 id="contacto">Contacto</h2>
+                <div class="contact-box">
+                    <p>Correo: josemoncadaperalta05@gmail.com | <a href="https://github.com/JMoncada04"
+                            target="_blank">GitHub</a> | Teléfono: +504 9926-4599</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+
+
+
+</body>
+
+</html>

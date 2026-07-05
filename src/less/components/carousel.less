@@ -1,0 +1,33 @@
+.carousel {
+    width: 100%;
+    overflow: hidden; 
+    position: relative;
+}
+
+.track {
+    display: flex;
+    transition: left 0.7s ease-in-out;
+    position: relative;
+    left: 0;
+}
+
+.slide {
+    min-width: 100%; 
+    img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    cursor: pointer;
+    height: 3.5rem;
+    width: 2rem;
+}
+
+.btnleft { left: 5px; }
+.btnright { right: 5px; }
